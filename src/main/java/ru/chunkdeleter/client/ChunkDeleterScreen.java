@@ -80,8 +80,12 @@ public class ChunkDeleterScreen extends Screen {
                 double sy = centerY + (chunk.z() - baseZ - panZ) * zoom;
                 int x1 = (int) Math.floor(sx);
                 int y1 = (int) Math.floor(sy);
-                int x2 = (int) Math.ceil(sx + Math.max(1.0, zoom - 1));
-                int y2 = (int) Math.ceil(sy + Math.max(1.0, zoom - 1));
+                // GuiGraphics.fill uses an exclusive right/bottom edge. Keep each
+                // chunk tile a fixed integer size so fractional pan offsets cannot
+                // make neighbouring tiles overlap into stripes or solid blocks.
+                int tileSize = Math.max(1, (int) Math.floor(zoom) - 1);
+                int x2 = x1 + tileSize;
+                int y2 = y1 + tileSize;
                 if (x2 < left || x1 > right || y2 < top || y1 > bottom) continue;
                 boolean isSelected = selected.contains(chunkKey(chunk.x(), chunk.z()));
                 graphics.fill(Math.max(left + 1, x1), Math.max(top + 1, y1),
