@@ -16,6 +16,8 @@ public class ChunkDeleterScreen extends Screen {
     private double panZ;
     private double pressX;
     private double pressY;
+    private double panStartX;
+    private double panStartZ;
     private boolean dragging;
 
     public ChunkDeleterScreen() { super(Component.translatable("screen.chunkdeleter.title")); }
@@ -113,6 +115,8 @@ public class ChunkDeleterScreen extends Screen {
         if (button == 0 && insideMap(mouseX, mouseY)) {
             pressX = mouseX;
             pressY = mouseY;
+            panStartX = panX;
+            panStartZ = panZ;
             dragging = false;
             return true;
         }
@@ -124,8 +128,10 @@ public class ChunkDeleterScreen extends Screen {
         if (button == 0 && insideMap(pressX, pressY)) {
             if (Math.abs(mouseX - pressX) + Math.abs(mouseY - pressY) > 3) dragging = true;
             if (dragging) {
-                panX -= dragX / zoom;
-                panZ -= dragY / zoom;
+                // Calculate from the original press position. This avoids accumulating
+                // inconsistent drag deltas and keeps the map grid stable while panning.
+                panX = panStartX - (mouseX - pressX) / zoom;
+                panZ = panStartZ - (mouseY - pressY) / zoom;
             }
             return true;
         }
