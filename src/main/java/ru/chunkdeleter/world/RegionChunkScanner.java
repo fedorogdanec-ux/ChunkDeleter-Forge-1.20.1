@@ -25,7 +25,7 @@ public final class RegionChunkScanner {
     private static final int HEADER_BYTES = 8192;
     private static final int LOCATION_TABLE_BYTES = 4096;
     private static final int CHUNKS_PER_REGION = 32;
-    private static final Pattern REGION_NAME = Pattern.compile("^r\.(-?\\d+)\.(-?\\d+)\\.mca$");
+    private static final Pattern REGION_NAME = Pattern.compile("^r\\.(-?\\d+)\\.(-?\\d+)\\.mca$");
 
     private RegionChunkScanner() {
     }
