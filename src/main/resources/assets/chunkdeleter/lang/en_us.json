@@ -1,10 +1,12 @@
 {
   "key.chunkdeleter.open": "Open Chunk Deleter",
   "key.categories.chunkdeleter": "Chunk Deleter",
-  "screen.chunkdeleter.title": "Chunk Deleter",
+  "screen.chunkdeleter.title": "Chunk Deleter — Chunk Map",
   "screen.chunkdeleter.scanning": "Scanning saved chunks...",
-  "screen.chunkdeleter.result": "Saved chunks found: %s",
-  "screen.chunkdeleter.warning": "Warning: results are limited or scanning failed",
-  "screen.chunkdeleter.description": "Safe read-only preview is currently available",
+  "screen.chunkdeleter.result": "Chunks found: %s",
+  "screen.chunkdeleter.warning": "Results are limited or scanning failed",
+  "screen.chunkdeleter.description": "Read-only preview",
+  "screen.chunkdeleter.selected": "Selected: %s",
+  "screen.chunkdeleter.map_help": "Wheel — zoom • Left click — select • Drag — pan",
   "screen.chunkdeleter.close": "Press Esc to close"
 }
