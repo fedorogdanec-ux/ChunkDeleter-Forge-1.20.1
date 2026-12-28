@@ -2,7 +2,9 @@
   "key.chunkdeleter.open": "Open Chunk Deleter",
   "key.categories.chunkdeleter": "Chunk Deleter",
   "screen.chunkdeleter.title": "Chunk Deleter",
-  "screen.chunkdeleter.status": "Interface scaffold — chunk map is not implemented yet",
-  "screen.chunkdeleter.description": "Next: world map and chunk selection",
+  "screen.chunkdeleter.scanning": "Scanning saved chunks...",
+  "screen.chunkdeleter.result": "Saved chunks found: %s",
+  "screen.chunkdeleter.warning": "Warning: results are limited or scanning failed",
+  "screen.chunkdeleter.description": "Safe read-only preview is currently available",
   "screen.chunkdeleter.close": "Press Esc to close"
 }
