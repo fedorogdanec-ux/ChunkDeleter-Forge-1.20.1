@@ -1,0 +1,8 @@
+{
+  "key.chunkdeleter.open": "Открыть Chunk Deleter",
+  "key.categories.chunkdeleter": "Chunk Deleter",
+  "screen.chunkdeleter.title": "Chunk Deleter",
+  "screen.chunkdeleter.status": "Заготовка интерфейса — просмотр чанков ещё не реализован",
+  "screen.chunkdeleter.description": "Следующий этап: карта мира и выбор чанков",
+  "screen.chunkdeleter.close": "Нажмите Esc, чтобы закрыть"
+}
