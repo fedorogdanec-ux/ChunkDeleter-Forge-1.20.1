@@ -1,10 +1,12 @@
 {
   "key.chunkdeleter.open": "Открыть Chunk Deleter",
   "key.categories.chunkdeleter": "Chunk Deleter",
-  "screen.chunkdeleter.title": "Chunk Deleter",
+  "screen.chunkdeleter.title": "Chunk Deleter — карта чанков",
   "screen.chunkdeleter.scanning": "Сканирование сохранённых чанков...",
-  "screen.chunkdeleter.result": "Найдено сохранённых чанков: %s",
-  "screen.chunkdeleter.warning": "Внимание: результат ограничен или сканирование завершилось ошибкой",
-  "screen.chunkdeleter.description": "Пока доступен только безопасный просмотр данных",
+  "screen.chunkdeleter.result": "Найдено чанков: %s",
+  "screen.chunkdeleter.warning": "Результат ограничен или сканирование завершилось ошибкой",
+  "screen.chunkdeleter.description": "Безопасный просмотр",
+  "screen.chunkdeleter.selected": "Выбрано: %s",
+  "screen.chunkdeleter.map_help": "Колесо — масштаб • ЛКМ — выбрать • Перетаскивание — обзор",
   "screen.chunkdeleter.close": "Нажмите Esc, чтобы закрыть"
 }
