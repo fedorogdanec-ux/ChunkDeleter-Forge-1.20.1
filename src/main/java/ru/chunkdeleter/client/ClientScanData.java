@@ -1,7 +1,6 @@
 package ru.chunkdeleter.client;
 
 import ru.chunkdeleter.world.RegionChunkScanner;
-
 import java.util.List;
 
 public final class ClientScanData {
@@ -17,17 +16,10 @@ public final class ClientScanData {
         received = true;
     }
 
-    public static int count() {
-        return chunks.size();
-    }
-
-    public static boolean isTruncated() {
-        return truncated;
-    }
-
-    public static boolean hasReceived() {
-        return received;
-    }
+    public static List<RegionChunkScanner.ChunkCoordinate> getChunks() { return chunks; }
+    public static int count() { return chunks.size(); }
+    public static boolean isTruncated() { return truncated; }
+    public static boolean hasReceived() { return received; }
 
     public static void reset() {
         chunks = List.of();
