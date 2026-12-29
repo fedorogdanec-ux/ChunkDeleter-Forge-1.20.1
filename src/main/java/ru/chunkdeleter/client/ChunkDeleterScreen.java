@@ -94,9 +94,13 @@ public class ChunkDeleterScreen extends Screen {
             }
         }
 
-        int playerX = (int) Math.round(width / 2.0);
-        int playerY = (int) Math.round((top + bottom) / 2.0);
-        graphics.fill(playerX - 2, playerY - 2, playerX + 3, playerY + 3, 0xFFFF5555);
+        // The player marker uses the same world-to-screen transform as chunks.
+        // Panning moves the map and the player marker together.
+        int playerX = (int) Math.round(width / 2.0 - panX * zoom);
+        int playerY = (int) Math.round((top + bottom) / 2.0 - panZ * zoom);
+        if (playerX >= left && playerX < right && playerY >= top && playerY < bottom) {
+            graphics.fill(playerX - 2, playerY - 2, playerX + 3, playerY + 3, 0xFFFF5555);
+        }
 
         Component status = ClientScanData.hasReceived()
                 ? Component.translatable("screen.chunkdeleter.result", ClientScanData.count())
